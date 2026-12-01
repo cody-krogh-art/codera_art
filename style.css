@@ -31,10 +31,12 @@ h3 {
 p {
   color:#dcbe81;
   font-family: "tahoma";
+  display: inline-block; 
 }
 a {
   color: #dcbe81;
   font-family: "tahoma";
+  display: inline-block;
 }
 iframe {
   width: 75vw; 

@@ -5,7 +5,7 @@ body {
 }
 header {
   background-color: black;
-  display:inline-block;
+  display:block;
   position:fixed; 
   margin:0;
   padding:0;
@@ -27,17 +27,14 @@ h2 {
 h3 {
   color:#dcbe81;
   font-family: "tahoma";
-  display: inline-block;
 }
 p {
   color:#dcbe81;
   font-family: "tahoma";
-  display: inline-block; 
 }
 a {
   color: #dcbe81;
   font-family: "tahoma";
-  display: inline-block;
 }
 iframe {
   width: 75vw; 

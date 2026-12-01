@@ -27,6 +27,7 @@ h2 {
 h3 {
   color:#dcbe81;
   font-family: "tahoma";
+  display: inline-block;
 }
 p {
   color:#dcbe81;

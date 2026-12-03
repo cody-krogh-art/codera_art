@@ -130,6 +130,12 @@ a.class2 {
 .center {
   text-align: center
 }
+.right {
+  float: right; 
+}
+.left {
+  float: left;
+}
 @keyframes slidein {
   from {
     translate: 150vw 0;

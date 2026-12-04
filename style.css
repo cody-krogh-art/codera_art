@@ -41,8 +41,10 @@ a {
   font-family: "tahoma";
 }
 iframe {
-  width: 75vw; 
-  height: auto; 
+  max-width: 75vw; 
+  max-height: 45vw; 
+  min-width: 75vw; 
+  min-height: 45vw; 
 }
 img {
   width: 100vw; 
@@ -89,7 +91,6 @@ a.class2 {
   text-align: center;
   margin:0;
   padding:0;
-  max-width: 100vw;
 }
 .container2 {
   animation: slidein 1.5s ease, fadein 1.5s ease;

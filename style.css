@@ -45,6 +45,7 @@ iframe {
   max-height: 40vw; 
   min-width: 70vw; 
   min-height: 40vw; 
+  padding: 20px;
 }
 img {
   width: 100vw; 

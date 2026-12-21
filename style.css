@@ -52,6 +52,7 @@ img {
   height: auto;
   position: inline-block;
   object-fit: scale-down;
+  z-index: 1;
 }
 .cornerimage {
   height: 10vw; 
@@ -61,7 +62,7 @@ img {
   right: 0; 
   margin: 0; 
   padding: 0;
-  z-index: 1;
+  z-index: 3;
 }
 video {
   position: inline-block; 

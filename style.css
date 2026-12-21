@@ -50,9 +50,7 @@ img {
   width: 100vw; 
   max-width: 100vw; 
   height: auto;
-  position: inline-block;
   object-fit: scale-down;
-  z-index: 1;
 }
 .cornerimage {
   height: 10vw; 

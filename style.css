@@ -180,7 +180,7 @@ a.class2 {
   }
 }
 .sliding-background {
-  background-repeat: repeat-x;
+  background: url("IMG_2924.JPG") repeat-x; 
   height: 300px;
   width: 5076px; 
   animation: slide 60s linear infinite; 

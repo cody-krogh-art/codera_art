@@ -85,8 +85,15 @@ a.class2 {
   min-height: 300px; 
   width: 100%;
 } 
+.index1 {
+  animation: slidein 1.5s ease, fadein 2s ease; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center; 
+  width: 100%; 
+} 
 .index2 {
-  animation: slidein 1.5s ease, fadein 1.5s ease;
+  animation: slidein 2s ease, fadein 2s ease;
   background-repeat: no-repeat; 
   background-size: cover;
   background-position: center;

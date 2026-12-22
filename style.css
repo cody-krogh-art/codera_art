@@ -164,6 +164,14 @@ a.class2 {
   to{
     translate: 0 0;
 }
+@keygrames slideinback {
+  from {
+    translate: -150vw 0; 
+  }
+  to {
+    translate: 0 0;
+  }
+}
 @keyframes fadein {
   from {
     opacity: 0;

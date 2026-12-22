@@ -164,7 +164,7 @@ a.class2 {
   to{
     translate: 0 0;
 }
-@keygrames slideinback {
+@keyframes slideinback {
   from {
     translate: -150vw 0; 
   }

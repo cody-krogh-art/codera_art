@@ -171,3 +171,15 @@ a.class2 {
   to{
     opacity: 1;
 }
+@keyframes bgScrollLeft {
+  from {
+    background-position: 0 0; 
+  }
+  to {
+    background-position: -6250px 0;
+  }
+}
+#bg {
+  background-repeat: repeat-x; 
+  animation: bgScrollLeft 5s linear infinite; 
+}

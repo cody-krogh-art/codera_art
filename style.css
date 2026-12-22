@@ -157,6 +157,9 @@ a.class2 {
 .left {
   float: left;
 }
+.slideinback {
+  animation: slideinback 1.5s ease, fadein 3s ease; 
+}
 @keyframes slidein {
   from {
     translate: 150vw 0;

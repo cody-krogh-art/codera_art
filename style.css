@@ -184,6 +184,7 @@ a.class2 {
   animation: imageslide 60s linear infinite; 
   width: 150vw;
   height: auto;
+  z-index: 3;
 }
 .sliding-background {
   background-image: url("IMG_2949.JPG") repeat-x; 

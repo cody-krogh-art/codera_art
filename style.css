@@ -171,13 +171,16 @@ a.class2 {
   to{
     opacity: 1;
 }
-@keyframes slide {
+@keyframes imageslide {
   0% {
     transform: translate3d(0,0,0); 
   }
   100% {
     transform: translate3d(-1692px,0,0);
   }
+}
+.imageslide {
+  animation: imageslide 60s linear infinite; 
 }
 .sliding-background {
   background-image: url("IMG_2949.JPG") repeat-x; 

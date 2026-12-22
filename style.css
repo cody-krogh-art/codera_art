@@ -173,14 +173,17 @@ a.class2 {
 }
 @keyframes imageslide {
   0% {
-    transform: translate3d(0,0,0); 
+    transform: 150vw 0; 
   }
   100% {
-    transform: translate3d(-1692px,0,0);
+    transform: 0 0;
   }
 }
 .imageslide {
+  background-image: url("IMG_2949.JPG") repeat-x;
   animation: imageslide 60s linear infinite; 
+  width: 150vw;
+  height: auto;
 }
 .sliding-background {
   background-image: url("IMG_2949.JPG") repeat-x; 

@@ -171,15 +171,20 @@ a.class2 {
   to{
     opacity: 1;
 }
-@keyframes bgScrollLeft {
-  from {
-    background-position: 0 0; 
+@keyframes slide {
+  0% {
+    transform: translate3d(0,0,0); 
   }
-  to {
-    background-position: -800px 0;
+  100% {
+    transform: translate3d(-1692px,0,0);
   }
 }
-#bg {
-  background-repeat: repeat-x; 
-  animation: bgScrollLeft 5s linear infinite; 
+.sliding-background {
+  background: url("IMG_2949.JPG") repeat-x;
+  height: 300px;
+  width: 5076px; 
+  animation: slide 60s linear infinite; 
+}
+.overflow {
+  overflow: hidden; 
 }

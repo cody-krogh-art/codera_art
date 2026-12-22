@@ -184,7 +184,6 @@ a.class2 {
   height: 300px;
   width: 5076px; 
   animation: slide 60s linear infinite; 
-  position: static; 
 }
 .overflow {
   overflow: hidden; 
